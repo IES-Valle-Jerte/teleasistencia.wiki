@@ -11,7 +11,9 @@ Para el login social hay que emplear una cuenta de Google, se accede (de momento
 
 3. **Modificación de modelos**: Los modelos del E/R anterior se encuentrar implementados en Django en el fichero ```Server/teleasistencia/teleasistenciaApp/models.py```. No hace falta trabajar con SQL, con Django siempre se trabaja directamente con [los modelos](https://docs.djangoproject.com/en/3.2/topics/db/models/). La base de datos que se está empleando es SQLlite, el fichero de la base de datos está en ```Server/teleasistencia/db.sqlite3```. Si hubiese que hacer cambios sobre los modelos habría que [realizar migraciones y aplicar esas migraciones](https://docs.djangoproject.com/en/3.2/topics/migrations/).
 
-4. **Comunicación de dudas y resolución de las mismas**. Para contribuir en el proyecto y poder solicitar asistencia para resolver problemas se emplearán los [issues del repositorio principal](https://github.com/IES-Valle-Jerte/teleasistencia/issues).
+4. Consultas y modificación sobre los datos. Todas estas operaciones se realizan a través de los modelos, no hace falta SQL. Hay numerosos ejemplos en el código del proyecto, pero se recomienda consultar la [documentación oficial sobre Queries](https://docs.djangoproject.com/en/3.2/topics/db/queries/).
+
+5. **Comunicación de dudas y resolución de las mismas**. Para contribuir en el proyecto y poder solicitar asistencia para resolver problemas se emplearán los [issues del repositorio principal](https://github.com/IES-Valle-Jerte/teleasistencia/issues).
 
 ## Manual del usuario
 
