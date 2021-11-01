@@ -8,15 +8,17 @@ En las últimas versiones, solamente se permite OAuth a las web que sean seguras
 
 Para configurar OAuth es necesario hacerlo desde la consola del desarrollador de google. Se configuró como un proyecto nuevo con las siguientes características:
 
-![1Proyecto](https://ibb.co/vBTdKND)
+![1Proyecto](https://i.ibb.co/FWyYjQn/1proyecto.png)
 
 Para continuar le dimos a habilitar la API:
 
-![2HabilitarAPI](https://ibb.co/sPwpv6t)
+![2HabilitarAPI](https://i.ibb.co/z5RWh7N/image.png)
 
 Desde Credenciales se genera un nuevo ID de clientes OAuth 2.0
 
-![3IDCliente Oauth](https://ibb.co/34NRWML)
+![3IDCliente Oauth](https://i.ibb.co/FmwHJ0j/image.png)
 
-Se ha configurado la redirección desde las URIs válidas. Cuando se lleve a producción habrá que añadir más uris válidas.
+Se ha configurado la redirección desde las URIs válidas. 
+
+
 
