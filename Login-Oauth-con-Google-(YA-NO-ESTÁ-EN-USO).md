@@ -1,3 +1,8 @@
+#IMPORTANTE: 
+
+**ESTA PÁGINA DE LA WIKI SE MANTIENE COMO REFERENCIA, POR SI FUESE NECESARIA PARA UN FUTURO**
+
+
 # Login con OAuth.
 
 Para loguearse en el sistema se puede emplear OAuth de Google.
