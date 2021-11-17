@@ -1,4 +1,11 @@
-Los pasos que tenemos que realizar son:
+Podemos hacer desde la interfaz de github o desde git con comando.
+
+# Desde la interfaz de github
+
+Tenemos que acceder a nuestro proyecto (al que queramos traer los cambios). Vamos a Code -> Fetch upstream (debajo de "Code") y seleccionamos "Fetch and merge". En el caso de no haber conflictos no tenemos que tocar anda más.
+Si hay conflictos debemos de seleccionar "Open pull request". A continuación, con la flecha añadiremos los cambios si consideramos que tenemos que hacerlo.
+
+# Desde git con comandos
 
 0. Partimos de tener actualizada nuestra rama, sino hacemos un pull.
 1. Nos vamos a la ruta del proyecto `cd teleasistencia`
