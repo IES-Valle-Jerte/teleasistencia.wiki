@@ -17,17 +17,19 @@ class GroupSerializer(serializers.HyperlinkedModelSerializer):
     class Meta:
         model = Group
 <<<<<<< HEAD
-        fields = ["pk", "name"]
+        fields = ['pk', 'name']
 =======
-        fields = ["url", "name"] 
+        fields = ['url', "name'] 
 >>>>>>> d6bde77 (Serialización tablas, ModelViewSet y urls) 
 ```
 Resultado:
 
-```class GroupSerializer(serializers.HyperlinkedModelSerializer):
+```
+class GroupSerializer(serializers.HyperlinkedModelSerializer):
     class Meta:
         model = Group
-        fields = ['pk', 'name'] ```
+        fields = ['pk', 'name'] 
+```
 
 9. Hacemos un commit
 10. Hacemos un push
