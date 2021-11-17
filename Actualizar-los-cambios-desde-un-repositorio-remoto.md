@@ -1,4 +1,5 @@
 Los pasos que tenemos que realizar son:
+
 0. Partimos de tener actualizada nuestra rama, sino hacemos un pull.
 1. Nos vamos a la ruta del proyecto `cd teleasistencia`
 2. Asociar nuestro repositorio con el de la nube (si hemos hecho un fork debería de estar hecho, dará error al ejecutar el comando) `git remote add upstream https://github.com/IES-Valle-Jerte/teleasistencia
