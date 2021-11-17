@@ -12,7 +12,7 @@ Si hay conflictos debemos de seleccionar "Open pull request". A continuación, c
 2. Asociar nuestro repositorio con el de la nube (si hemos hecho un fork debería de estar hecho, dará error al ejecutar el comando) `git remote add upstream https://github.com/IES-Valle-Jerte/teleasistencia
 `
 3. Actualizar la información de ramas. No baja el contenido `git fetch upstream`
-4. Vamos a la rama main o la rama que queramos actualizar `git checkout main`
+4. Vamos a la rama main o la rama que queramos actualizar `git checkout origin/main`
 5. Comprobamos que los cambios, aún no se han actualizado, vemos los distintos commits `git log`
 6. Añado los cambios de la rama upstream sobre main `git rebase upstream/main`
 7. Comprobamos que los cambios, vemos que nos aparecen los commits de la rama que queremos traer `git log`
