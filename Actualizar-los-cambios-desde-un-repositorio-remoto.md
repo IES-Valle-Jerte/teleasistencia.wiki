@@ -18,7 +18,7 @@ Lo segundo es resolver el conflicto, dejando la parte que nos interesa. Ejemplo:
 <<<<<<< HEAD
         fields = ['pk', 'name']
 =======
-        fields = ['url', 'name']' 
+        fields = ['url', 'name'] 
 >>>>>>> d6bde77 (Serialización tablas, ModelViewSet y urls) `
 
 Resultado:
