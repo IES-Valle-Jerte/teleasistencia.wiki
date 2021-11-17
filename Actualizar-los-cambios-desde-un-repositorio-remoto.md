@@ -12,7 +12,8 @@ Los pasos que tenemos que realizar son:
 Lo primero tenemos que ver los ficheros afectados, en pycharm se marcan con color rojo.
 Lo segundo es resolver el conflicto, dejando la parte que nos interesa. Ejemplo:
 
-```class GroupSerializer(serializers.HyperlinkedModelSerializer):
+```
+class GroupSerializer(serializers.HyperlinkedModelSerializer):
     class Meta:
         model = Group
 <<<<<<< HEAD
